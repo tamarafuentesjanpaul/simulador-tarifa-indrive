@@ -1,0 +1,14 @@
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\bin\Debug\net10.0\SimuladorTarifaIndrive.exe
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\bin\Debug\net10.0\SimuladorTarifaIndrive.deps.json
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\bin\Debug\net10.0\SimuladorTarifaIndrive.runtimeconfig.json
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\bin\Debug\net10.0\SimuladorTarifaIndrive.dll
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\bin\Debug\net10.0\SimuladorTarifaIndrive.pdb
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\SimuladorTarifaIndrive.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\SimuladorTarifaIndrive.AssemblyInfoInputs.cache
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\SimuladorTarifaIndrive.AssemblyInfo.cs
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\SimuladorTarifaIndrive.csproj.CoreCompileInputs.cache
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\SimuladorTarifaIndrive.dll
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\refint\SimuladorTarifaIndrive.dll
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\SimuladorTarifaIndrive.pdb
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\SimuladorTarifaIndrive.genruntimeconfig.cache
+C:\Users\TAMARA\Desktop\SimuladorTarifaIndrive\SimuladorTarifaIndrive\obj\Debug\net10.0\ref\SimuladorTarifaIndrive.dll
